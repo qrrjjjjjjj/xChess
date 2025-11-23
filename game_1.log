@@ -1,0 +1,67 @@
+id name LycivChess 1.0
+id author LycivDev
+option name Hash type spin default 32 min 1 max 2048
+option name Threads type spin default 1 min 1 max 256
+uciok
+readyok
+info depth 1 score cp 74 nodes 51 time 0 pv b1c3
+info depth 2 score cp 10 nodes 342 time 0 pv b1c3
+info depth 3 score cp 74 nodes 1563 time 1 pv b1c3
+info depth 4 score cp 10 nodes 7840 time 7 pv b1c3
+info depth 5 score cp 19 nodes 26128 time 36 pv b1c3
+info depth 6 score cp 34 nodes 213593 time 201 pv b1c3
+bestmove b1c3
+info depth 1 score cp 34 nodes 1 time 0 pv b1c3
+info depth 2 score cp 34 nodes 2 time 0 pv b1c3
+info depth 3 score cp 34 nodes 3 time 0 pv b1c3
+info depth 4 score cp 34 nodes 4 time 0 pv b1c3
+info depth 5 score cp 34 nodes 5 time 0 pv b1c3
+info depth 6 score cp 34 nodes 6 time 0 pv b1c3
+info depth 7 score cp 53 nodes 125389 time 169 pv b1c3
+info depth 8 score cp 40 nodes 669030 time 987 pv b1c3
+info depth 9 score cp 44 nodes 2947525 time 7472 pv b1c3
+info depth 10 score cp 57 nodes 11215111 time 30655 pv b1c3
+bestmove b1c3
+info depth 1 score cp 57 nodes 1 time 0 pv b1c3
+info depth 2 score cp 57 nodes 2 time 0 pv b1c3
+info depth 3 score cp 57 nodes 3 time 0 pv b1c3
+info depth 4 score cp 57 nodes 4 time 0 pv b1c3
+info depth 5 score cp 57 nodes 5 time 0 pv b1c3
+info depth 6 score cp 57 nodes 6 time 0 pv b1c3
+bestmove b1c3
+info depth 1 score cp 57 nodes 1 time 0 pv b1c3
+info depth 2 score cp 57 nodes 2 time 0 pv b1c3
+info depth 3 score cp 57 nodes 3 time 0 pv b1c3
+info depth 4 score cp 57 nodes 4 time 0 pv b1c3
+info depth 5 score cp 57 nodes 5 time 0 pv b1c3
+info depth 6 score cp 57 nodes 6 time 0 pv b1c3
+info depth 7 score cp 57 nodes 7 time 0 pv b1c3
+info depth 8 score cp 57 nodes 8 time 0 pv b1c3
+info depth 9 score cp 57 nodes 9 time 0 pv b1c3
+info depth 10 score cp 57 nodes 10 time 0 pv b1c3
+bestmove b1c3
+info depth 1 score cp 57 nodes 1 time 0 pv b1c3
+info depth 2 score cp 57 nodes 2 time 0 pv b1c3
+info depth 3 score cp 57 nodes 3 time 0 pv b1c3
+info depth 4 score cp 57 nodes 4 time 0 pv b1c3
+info depth 5 score cp 57 nodes 5 time 0 pv b1c3
+info depth 6 score cp 57 nodes 6 time 0 pv b1c3
+bestmove b1c3
+info depth 1 score cp 57 nodes 1 time 0 pv b1c3
+info depth 2 score cp 57 nodes 2 time 0 pv b1c3
+info depth 3 score cp 57 nodes 3 time 0 pv b1c3
+info depth 4 score cp 57 nodes 4 time 0 pv b1c3
+info depth 5 score cp 57 nodes 5 time 0 pv b1c3
+info depth 6 score cp 57 nodes 6 time 0 pv b1c3
+info depth 7 score cp 57 nodes 7 time 0 pv b1c3
+info depth 8 score cp 57 nodes 8 time 0 pv b1c3
+info depth 9 score cp 57 nodes 9 time 0 pv b1c3
+info depth 10 score cp 57 nodes 10 time 0 pv b1c3
+bestmove b1c3
+info depth 1 score cp 57 nodes 1 time 0 pv b1c3
+info depth 2 score cp 57 nodes 2 time 0 pv b1c3
+info depth 3 score cp 57 nodes 3 time 0 pv b1c3
+info depth 4 score cp 57 nodes 4 time 0 pv b1c3
+info depth 5 score cp 57 nodes 5 time 0 pv b1c3
+info depth 6 score cp 57 nodes 6 time 0 pv b1c3
+bestmove b1c3
